@@ -28,7 +28,7 @@ Here I share my projects that I develop as I learn.
   Vídeo: https://github.com/user-attachments/assets/db1c4bd0-5bc6-4959-84db-ef76e2ac5c2c
 
 * Mini keyboard. Conponents: 4x pushbuttons, 2x 4.7kΩ resistors, 1x 1kΩ resistor, 1x 1MΩ resistor, 1x piezo. Description of the project: In this project, I built a resistor ladder with 4 buttons in parallel to get different analog values from the circuit, then I made those different 4 analog values from the buttons correspond to different frequencies to play on the piezo, so, as I pressed different buttons, the piezo would play different notes (frequencies).
-  Schematic: <img width="1837" height="757" alt="image" src="https://github.com/user-attachments/assets/f1ab1e04-3d69-4948-8d36-912293717383" />
+  Eletrical schematic: <img width="1837" height="757" alt="image" src="https://github.com/user-attachments/assets/f1ab1e04-3d69-4948-8d36-912293717383" />
   Code: https://github.com/bba201/keyboard
   Video: https://github.com/user-attachments/assets/6d1eb85b-3059-4e04-b87d-1d928fd15d48
 
@@ -38,6 +38,8 @@ Here I share my projects that I develop as I learn.
   Videos: humid earth cup - https://github.com/user-attachments/assets/ba7ba93c-417e-41c6-ab1e-f9790167fea8
   dry earth cup - https://github.com/user-attachments/assets/5e4d558a-5d70-4805-91c3-d9124d98c018 ,
   The device: <img width="1536" height="1299" alt="WhatsApp Image 2026-12-12 at 12 33 41" src="https://github.com/user-attachments/assets/0132fbec-150e-4000-8f00-2f800dc4fdd8" /> <img width="1204" height="1600" alt="WhatsApp Image 2026-12-12 at 12 36 10" src="https://github.com/user-attachments/assets/e8ba737e-4003-4bc2-8966-cad43aa13dd6" />
+  Eletrical schematic:<img width="1691" height="796" alt="watering_system_schematic" src="https://github.com/user-attachments/assets/33e1af13-7061-450b-a500-2af99f3f6d80" />
+
 
 
 
